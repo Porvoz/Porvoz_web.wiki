@@ -24,3 +24,7 @@ Esto mejora la adherencia al tratamiento, reduce riesgos de salud y brinda mayor
 **Product Owners:**
 - Mateo Zacar  
 - Styven Bedoya 
+
+
+
+[Acuerdo con el Cliente](Acuerdo-con-el-Cliente)
