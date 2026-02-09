@@ -1,5 +1,6 @@
 # Porvoz 
-![Logo](LogoPorvoz.jpg)
+![Logo](LogoPorvoz.jpeg)
+
 **Porvoz** es una aplicación web que apoya a adultos mayores y pacientes con enfermedades crónicas en la correcta toma de sus medicamentos mediante llamadas automatizadas de voz con inteligencia artificial.  
 La solución permite a cuidadores configurar medicamentos, horarios y dosis, y realizar seguimiento al cumplimiento del tratamiento.  
 A diferencia de los recordatorios tradicionales, Porvoz utiliza llamadas activas que no dependen de que el paciente revise su celular.  
