@@ -20,6 +20,10 @@ Mateo Zacar y Styven Bedoya cumplen el rol de Product Owners, encargándose de d
 
 ### Público objetivo y contexto
 El público objetivo de Porvoz son personas que deben tomar medicamentos de forma regular, y en especial adultos que, por su rutina o por temas de memoria, pueden olvidar alguna dosis. La aplicación está pensada para apoyar a este tipo de usuarios mediante recordatorios claros y directos, sin procesos complejos ni configuraciones difíciles.
+<p align="center">
+  <img src="DiagramaContexto.png" alt="Diagrama de contexto Porvoz" width="600">
+</p>
+
 
 
 ---
@@ -31,6 +35,9 @@ El público objetivo de Porvoz son personas que deben tomar medicamentos de form
 3. El sistema realiza llamadas automáticas cuando corresponde la toma.
 4. El sistema registra si la llamada fue atendida o no.
 5. El cuidador consulta el historial de cumplimiento.
+<p align="center">
+  <img src="DiagramaFlujo.png" alt="Flujo de interaccion Porvoz" width="600">
+</p>
 
 ---
 
