@@ -75,48 +75,158 @@ Existen aplicaciones como Medisafe, MyTherapy y CareZone que ayudan a las person
 
 Porvoz es diferente y tan importante porque utiliza llamadas automáticas con inteligencia artificial para recordar los medicamentos directamente, sin depender de que el paciente vea el celular. Este enfoque garantiza que los recordatorios lleguen de manera activa y confiable, aumentando la adherencia al tratamiento y dando tranquilidad a los cuidadores. Ninguna de las otras aplicaciones ofrece este nivel de interacción directa y personalizada.
 
+---
+## 3. User Story Mapping y Backlog del Producto
+
+### 3.1 Story Mapping
+El Story Mapping del proyecto **Porvoz** se realizó utilizando la plataforma Trello, donde se organizaron las actividades principales del usuario, las épicas y las historias de usuario que componen la solución.
+
+👉 Enlace al Story Mapping:  
+https://trello.com/b/FVyaY6By/porvoz
 
 ---
 
-## User Story Mapping y Backlog
+### 3.2 Backlog del Producto
+El Backlog del Producto contiene el conjunto priorizado de historias de usuario necesarias para desarrollar el MVP de la webapp Porvoz.
 
-### Story Mapping
-[Tablero Trello](https://trello.com/b/FVyaY6By/porvoz)
+- El backlog está organizado en **épicas**.
+- Se incluyen **al menos 20 historias de usuario**.
+- Cada historia de usuario sigue el formato estándar:
+  > *Como [tipo de usuario], quiero [objetivo], para [beneficio]*
 
-### Backlog del Producto
-El backlog se gestiona en la herramienta de gestión del proyecto e incluye al menos 20 historias de usuario agrupadas en épicas.
+👉 Enlace al Backlog del Producto (plataforma de gestión de proyectos):  
+**[Agregar enlace aquí]**
 
 ---
 
-## Diseño de la Arquitectura
+### 3.3 Sprint 1 Planning
+En esta sección se detallan las historias de usuario seleccionadas para el **Sprint 1**, de acuerdo con la prioridad definida por el Product Owner y la capacidad del equipo.
 
-### Alcance del MVP
-El MVP se centrará en la gestión de medicamentos, llamadas automáticas simuladas y consulta de historial.
+#### Historias de Usuario del Sprint 1
+Para cada historia de usuario se debe especificar la siguiente información:
 
-### Requisitos no funcionales
-- Usabilidad
-- Accesibilidad
-- Seguridad
-- Rendimiento básico para un entorno web académico
+##### Historia de Usuario X
+- **Descripción:**  
+  Como __________, quiero __________, para __________.
 
-### Modelado del dominio
-Se definirán entidades como:
-- Paciente
-- Cuidador
-- Medicamento
-- Recordatorio
-- Llamada
+- **Tareas:**
+  - Tarea 1
+  - Tarea 2
+  - Tarea 3
 
-Se incluirán diagramas de clases o entidad-relación.
+- **Criterios de aceptación:**
+  - Criterio 1
+  - Criterio 2
+  - Criterio 3
 
-### Componentes del sistema
-- Frontend web
-- Backend de lógica de negocio
-- Servicio de llamadas (simulado)
-- Base de datos
+- **Estimación de esfuerzo:**  
+  (Ejemplo: 3 puntos de historia / 5 horas)
 
-### Diagrama de componentes
-Se presentará un diagrama que justifique la arquitectura propuesta.
+- **Responsable:**  
+  Nombre del integrante del equipo
+
+(Repetir esta estructura para cada historia incluida en el Sprint 1)
+
+---
+
+## 4. Diseño de la Arquitectura
+
+### 4.1 Alcance
+El MVP de **Porvoz** tendrá como alcance principal el desarrollo de una **webapp funcional** que permita validar la solución propuesta frente al problema identificado.
+
+El MVP incluirá:
+- Funcionalidades esenciales para la gestión de usuarios.
+- Configuración básica de recordatorios de medicamentos.
+- Simulación o implementación inicial de llamadas automatizadas.
+- Visualización del estado de cumplimiento del tratamiento.
+
+Quedan fuera del alcance del MVP:
+- Integraciones avanzadas con sistemas clínicos externos.
+- Escalabilidad a nivel productivo o comercial.
+- Certificaciones médicas o regulatorias.
+
+---
+
+### 4.2 Dimensiones del sistema y Requisitos No Funcionales
+
+#### Dimensiones del sistema
+- **Cantidad estimada de usuarios:**  
+  (Ejemplo: hasta 100 usuarios concurrentes en el MVP)
+- **Número de peticiones por segundo:**  
+  (Ejemplo: bajo volumen, enfocado en uso académico)
+- **Tiempos de respuesta esperados:**  
+  (Ejemplo: menos de 2 segundos para operaciones principales)
+
+#### Requisitos no funcionales
+- **Seguridad:**  
+  Autenticación básica, protección de datos sensibles.
+- **Usabilidad:**  
+  Interfaz sencilla, orientada a adultos mayores y cuidadores.
+- **Accesibilidad:**  
+  Tipografías legibles, contraste adecuado, lenguaje claro.
+- **Disponibilidad:**  
+  Acceso a través de navegador web.
+- **Mantenibilidad:**  
+  Código modular y documentado.
+
+---
+
+### 4.3 Modelado del Dominio
+
+#### Entidades principales
+A continuación se describen las principales entidades del dominio del negocio:
+
+- **Usuario:** Persona que interactúa con la webapp.
+- **Paciente:** Adulto mayor o paciente crónico que recibe recordatorios.
+- **Cuidador:** Persona responsable del seguimiento del paciente.
+- **Medicamento:** Información sobre dosis, horarios y frecuencia.
+- **Recordatorio:** Evento programado para notificar la toma del medicamento.
+- **Llamada:** Registro de llamadas automatizadas realizadas por el sistema.
+
+#### Diagrama del dominio
+En la siguiente figura se muestra el diagrama que representa las relaciones entre las entidades del dominio:
+
+**[Insertar diagrama aquí]**
+
+---
+
+### 4.4 Descripción de los Componentes
+
+El sistema Porvoz se compone de los siguientes componentes principales:
+
+- **Frontend Web:**  
+  Interfaz de usuario accesible desde navegador web.  
+  Tecnologías: (Ejemplo: HTML, CSS, JavaScript, React)
+
+- **Backend / API:**  
+  Lógica de negocio y gestión de datos.  
+  Tecnologías: (Ejemplo: Node.js, Express, Django, etc.)
+
+- **Base de Datos:**  
+  Almacenamiento de usuarios, pacientes, medicamentos y recordatorios.  
+  Tecnologías: (Ejemplo: PostgreSQL, MySQL, MongoDB)
+
+- **Servicio de Llamadas Automatizadas:**  
+  Componente encargado de generar llamadas o simulaciones de recordatorio.  
+  Tecnologías: (Ejemplo: API externa, IA, servicios de voz)
+
+---
+
+### 4.5 Diagrama de Componentes del Sistema
+
+A continuación se presenta el diagrama de componentes que muestra la arquitectura general del sistema y la interacción entre sus módulos:
+
+**[Insertar diagrama de componentes aquí]**
+
+#### Justificación del diseño
+El diseño arquitectónico propuesto responde a:
+- La naturaleza de una **webapp orientada a prototipado**.
+- La necesidad de **separación de responsabilidades**.
+- La facilidad de mantenimiento y escalabilidad futura.
+- El cumplimiento de los requisitos no funcionales prioritarios, especialmente usabilidad y accesibilidad.
+
+---
+
 
 ---
 
