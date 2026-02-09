@@ -272,54 +272,14 @@ Porvoz es diferente y tan importante porque utiliza llamadas automáticas con in
 ---
 ## 3. User Story Mapping y Backlog del Producto
 
-### 3.1 Story Mapping
-El Story Mapping del proyecto **Porvoz** se realizó utilizando la plataforma Trello, donde se organizaron las actividades principales del usuario, las épicas y las historias de usuario que componen la solución.
+El User Story Mapping y el Backlog del Producto del proyecto Porvoz se gestionan en un único tablero de Trello.
 
-👉 Enlace al Story Mapping:  
-https://trello.com/b/FVyaY6By/porvoz
+En este tablero se organizan las historias de usuario en la columna To Do, cada una con su descripción y con etiquetas de prioridad basadas en la metodología MoSCoW (Must have, Should have, Could have, Won’t have).
 
----
+- [Enlace al tablero de Trello](https://trello.com/b/FVyaY6By/porvoz)
 
-### 3.2 Backlog del Producto
-El Backlog del Producto contiene el conjunto priorizado de historias de usuario necesarias para desarrollar el MVP de la webapp Porvoz.
+Las historias seleccionadas para el Sprint 1 se toman directamente de este tablero, de acuerdo con la prioridad y la capacidad del equipo
 
-- El backlog está organizado en **épicas**.
-- Se incluyen **al menos 20 historias de usuario**.
-- Cada historia de usuario sigue el formato estándar:
-  > *Como [tipo de usuario], quiero [objetivo], para [beneficio]*
-
-👉 Enlace al Backlog del Producto (plataforma de gestión de proyectos):  
-**[Agregar enlace aquí]**
-
----
-
-### 3.3 Sprint 1 Planning
-En esta sección se detallan las historias de usuario seleccionadas para el **Sprint 1**, de acuerdo con la prioridad definida por el Product Owner y la capacidad del equipo.
-
-#### Historias de Usuario del Sprint 1
-Para cada historia de usuario se debe especificar la siguiente información:
-
-##### Historia de Usuario X
-- **Descripción:**  
-  Como __________, quiero __________, para __________.
-
-- **Tareas:**
-  - Tarea 1
-  - Tarea 2
-  - Tarea 3
-
-- **Criterios de aceptación:**
-  - Criterio 1
-  - Criterio 2
-  - Criterio 3
-
-- **Estimación de esfuerzo:**  
-  (Ejemplo: 3 puntos de historia / 5 horas)
-
-- **Responsable:**  
-  Nombre del integrante del equipo
-
-(Repetir esta estructura para cada historia incluida en el Sprint 1)
 
 ---
 
