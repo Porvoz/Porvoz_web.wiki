@@ -23,22 +23,17 @@ Aplicación web de recordatorios de medicación mediante llamadas de voz con IA.
 
 ---
 
-## 👥 Equipo
 
-Mateo zacar
+**Integrantes del equipo:**
+- Luis Alfonso Agudelo Ramírez  
+- Julián Lara Aristizabal  
+- Matías Martínez Moreno  
+- Nathalia Cardoza  
+- Samuel Samper  
 
-Styven Bedoya
-
-Luis Alfonso Agudelo Ramírez
-
-Julián Lara Aristizabal 
-
-Matías Martínez moreno
-
-Nathalia Cardoza
-
-Samuel Samper
-
+**Product Owners:**
+- Mateo Zacar  
+- Styven Bedoya 
 
 ---
 
