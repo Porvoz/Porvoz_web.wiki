@@ -1,4 +1,3 @@
-# Sprint 0
 ## Definición del Producto
 
 ### 1. Generalidades del Proyecto
@@ -57,15 +56,210 @@ Aplicación web interactiva que se ejecuta en un navegador y permite validar la 
 
 
 ---
+## Requisitos Funcionales del Sistema 
 
-## Determinación de necesidades
+### Consideraciones de alcance
+Los siguientes requisitos funcionales corresponden al desarrollo de un **Producto Mínimo Viable (MVP)** implementado como **webapp**, definido bajo restricciones de tiempo (un semestre académico), recursos económicos limitados y el objetivo principal de **validar la propuesta de valor del sistema antes de una posible evolución a aplicación móvil nativa**.
 
-### Requisitos funcionales
-Los requisitos se obtendrán mediante técnicas de elicitación, documentando:
-- Técnicas utilizadas
-- Participantes
-- Fecha de realización
-- Evidencias del proceso
+---
+
+### RF-01. Registro de cuidadores
+El sistema debe permitir que un cuidador se registre en la plataforma mediante un formulario con información básica (nombre, correo electrónico y contraseña).
+
+---
+
+### RF-02. Autenticación de cuidadores
+El sistema debe permitir que los cuidadores registrados inicien sesión utilizando sus credenciales.
+
+---
+
+### RF-03. Cierre de sesión
+El sistema debe permitir al cuidador cerrar sesión de forma segura.
+
+---
+
+### RF-04. Recuperación básica de acceso
+El sistema debe permitir la recuperación de acceso mediante verificación por correo electrónico (flujo básico o simulado).
+
+---
+
+### RF-05. Creación de pacientes
+El sistema debe permitir al cuidador registrar pacientes bajo su cuidado.
+
+---
+
+### RF-06. Edición de pacientes
+El sistema debe permitir al cuidador modificar la información de un paciente registrado.
+
+---
+
+### RF-07. Eliminación de pacientes
+El sistema debe permitir al cuidador eliminar pacientes, previa confirmación.
+
+---
+
+### RF-08. Asociación cuidador–paciente
+El sistema debe permitir que un cuidador administre uno o varios pacientes.
+
+---
+
+### RF-09. Registro de medicamentos
+El sistema debe permitir registrar medicamentos asociados a un paciente.
+
+---
+
+### RF-10. Edición de medicamentos
+El sistema debe permitir modificar la información de un medicamento existente.
+
+---
+
+### RF-11. Eliminación de medicamentos
+El sistema debe permitir eliminar medicamentos configurados.
+
+---
+
+### RF-12. Definición de dosis
+El sistema debe permitir especificar la dosis de cada medicamento.
+
+---
+
+### RF-13. Definición de horarios
+El sistema debe permitir definir uno o varios horarios para la toma de un medicamento.
+
+---
+
+### RF-14. Definición de frecuencia
+El sistema debe permitir configurar la frecuencia de consumo (diaria, varias veces al día).
+
+---
+
+### RF-15. Programación automática de recordatorios
+El sistema debe generar automáticamente recordatorios según la configuración del medicamento.
+
+---
+
+### RF-16. Gestión de agenda de recordatorios
+El sistema debe mantener una agenda interna de recordatorios programados.
+
+---
+
+### RF-17. Ejecución de llamadas automatizadas
+El sistema debe realizar llamadas automatizadas al paciente en el horario definido.
+
+---
+
+### RF-18. Mensaje de voz personalizado
+El sistema debe generar un mensaje de voz indicando nombre del medicamento y dosis.
+
+---
+
+### RF-19. Registro del estado de la llamada
+El sistema debe registrar si la llamada fue atendida o no atendida.
+
+---
+
+### RF-20. Registro de fecha y hora de llamadas
+El sistema debe almacenar la fecha y hora de cada llamada realizada.
+
+---
+
+### RF-21. Historial de recordatorios
+El sistema debe permitir al cuidador consultar el historial de recordatorios por paciente.
+
+---
+
+### RF-22. Filtros de historial
+El sistema debe permitir filtrar el historial por fechas y paciente.
+
+---
+
+### RF-23. Panel principal del cuidador
+El sistema debe mostrar un panel con información resumida del estado de los pacientes y recordatorios.
+
+---
+
+### RF-24. Visualización de próximos recordatorios
+El sistema debe mostrar los próximos medicamentos a tomar.
+
+---
+
+### RF-25. Notificación visual en la webapp
+El sistema debe mostrar alertas visuales sobre recordatorios próximos o fallidos.
+
+---
+
+### RF-26. Validación de datos de entrada
+El sistema debe validar que los datos ingresados sean correctos antes de almacenarlos.
+
+---
+
+### RF-27. Manejo de errores funcionales
+El sistema debe mostrar mensajes claros ante errores de operación.
+
+---
+
+### RF-28. Gestión básica de roles
+El sistema debe manejar al menos el rol de cuidador como usuario principal.
+
+---
+
+### RF-29. Acceso desde navegador web
+El sistema debe ser accesible desde navegadores web modernos sin instalación adicional.
+
+---
+
+### RF-30. Diseño responsive básico
+El sistema debe adaptarse a diferentes tamaños de pantalla.
+
+---
+
+### RF-31. Persistencia de información
+El sistema debe almacenar de forma persistente pacientes, medicamentos y recordatorios.
+
+---
+
+### RF-32. Asociación de llamadas a medicamentos
+El sistema debe asociar cada llamada realizada con el medicamento correspondiente.
+
+---
+
+### RF-33. Visualización de estado del tratamiento
+El sistema debe permitir visualizar si un paciente ha atendido o no sus recordatorios.
+
+---
+
+### RF-34. Configuración mínima del sistema
+El sistema debe permitir configurar parámetros básicos del sistema (idioma, formato de hora).
+
+---
+
+### RF-35. Registro de actividad del sistema
+El sistema debe registrar acciones relevantes realizadas por el cuidador.
+
+---
+
+### RF-36. Soporte para prototipo
+El sistema debe permitir desactivar funcionalidades no críticas para demostraciones.
+
+---
+
+### RF-37. Acceso controlado a la información
+El sistema debe asegurar que cada cuidador solo acceda a sus propios pacientes.
+
+---
+
+### RF-38. Visualización clara de información
+El sistema debe presentar la información de forma clara y comprensible para el usuario.
+
+---
+
+### RF-39. Flujo completo de configuración
+El sistema debe permitir completar el flujo desde registro hasta ejecución de llamadas.
+
+---
+
+### RF-40. Soporte para demostraciones académicas
+El sistema debe permitir ejecutar escenarios de prueba para sustentaciones.
 
 ---
 
