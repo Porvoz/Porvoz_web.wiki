@@ -113,10 +113,8 @@ Se presentará un diagrama que justifique la arquitectura propuesta.
 
 ---
 
-## Diseño de Interfaces
+## Prototipo
 
-### Prototipo
-Se presentará un prototipo interactivo (mockup).
+**Demostración del prototipo de la webapp Porvoz**  
+[Ver video del prototipo en YouTube](https://www.youtube.com/watch?v=DaOQr-f9_S8)
 
-### Pruebas de prototipo
-Se realizarán pruebas iniciales de aceptación con usuarios.
