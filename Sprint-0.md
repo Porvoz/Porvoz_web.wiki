@@ -340,7 +340,7 @@ A continuación se describen las principales entidades del dominio del negocio:
 #### Diagrama del dominio
 En la siguiente figura se muestra el diagrama que representa las relaciones entre las entidades del dominio:
 
-**[<!-- Uploading "diagrama_clases1.png"... -->]**
+**<img width="4986" height="3146" alt="Image" src="https://github.com/user-attachments/assets/d42368b5-8c61-4ba3-ae70-3e0b9c9c95f6" />**
 
 ---
 
