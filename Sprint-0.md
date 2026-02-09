@@ -1,60 +1,26 @@
-
-
-## Notas importantes
-
-- Por cada sprint se debe contar con evidencias de las ceremonias realizadas (actas, grabaciones, fotos).
-- Las entregas no se realizan en documentos Word, sino como secciones dentro de la Wiki.
-- Cada sprint tiene sustentación obligatoria.
-- La no asistencia de un integrante a la sustentación implica **0.0** en la nota del sprint.
-
----
-
-## Entrega Sprint 0
-
-### Entregables
-- Repositorios creados
-- Acuerdos con el cliente
-- Evidencias de las ceremonias
-- Definición del Producto
-- Diseño de la Arquitectura
-- Mockups de las Interfaces
-- Sustentación (clientes y profesores)
-
-### Ponderación
-
-| Entregable | Peso |
-|-----------|------|
-| Repositorios, Wiki, acuerdos y evidencias | 10% |
-| Definición del Producto | 20% |
-| Diseño de la Arquitectura | 30% |
-| Mockups de Interfaces | 20% |
-| Presentación | 20% |
-
----
-
+# Sprint 0
 ## Definición del Producto
 
 ### 1. Generalidades del Proyecto
 
 #### Descripción del problema y solución
 
-Muchas personas adultas y pacientes con enfermedades crónicas olvidan tomar sus medicamentos. Esto no siempre ocurre por descuido, sino por la complejidad de los tratamientos, la cantidad de medicamentos o fallas de memoria, lo que puede generar complicaciones graves de salud y hospitalizaciones evitables.
+Muchas personas adultas y pacientes con enfermedades crónicas olvidan tomar sus medicamentos. En la mayoría de los casos no es por descuido, sino por la cantidad de medicamentos, los distintos horarios o simplemente por fallas de memoria. Estos olvidos pueden afectar seriamente la salud, generar complicaciones médicas y aumentar el riesgo de hospitalización.
 
-Porvoz surge como una solución basada en llamadas automatizadas con inteligencia artificial que recuerdan al paciente, mediante voz, qué medicamento debe tomar y en qué momento. El cuidador puede configurar medicamentos, horarios y dosis, y consultar el historial de llamadas atendidas o ignoradas, obteniendo mayor tranquilidad y control del tratamiento.
+Para los familiares o cuidadores esto representa una preocupación constante, ya que no siempre pueden estar presentes para recordar cada toma o confirmar que el medicamento fue consumido correctamente.
+
+A partir de esta necesidad surge Porvoz, una aplicación web que apoya la toma de medicamentos mediante llamadas automatizadas con inteligencia artificial. El sistema permite que el cuidador configure los medicamentos, horarios y dosis, y que el paciente reciba una llamada por voz generada con IA que le indica exactamente qué medicamento debe tomar y en qué momento. Además, la aplicación registra si la llamada fue atendida o no, lo que permite al cuidador hacer seguimiento y tener mayor tranquilidad, incluso cuando no puede acompañar al paciente de forma presencial.
 
 ---
 
 ### Personas y roles del proyecto
-
-- **Product Owners:** Mateo Zacar y Styven Bedoya  
-- **Líder técnico:** Mariana  
-- **Equipo de desarrollo:** responsables del frontend, backend y la integración general del sistema.
+Mateo Zacar y Styven Bedoya cumplen el rol de Product Owners, encargándose de definir las funcionalidades del producto y priorizar los requerimientos según las necesidades del usuario. Mariana participa como líder técnico, siendo responsable de la arquitectura del sistema y de las decisiones técnicas principales. El resto del equipo participa como programadores, apoyando el desarrollo del backend, frontend y la implementación general de la aplicación.
 
 ---
 
 ### Público objetivo y contexto
+El público objetivo de Porvoz son personas que deben tomar medicamentos de forma regular, y en especial adultos que, por su rutina o por temas de memoria, pueden olvidar alguna dosis. La aplicación está pensada para apoyar a este tipo de usuarios mediante recordatorios claros y directos, sin procesos complejos ni configuraciones difíciles.
 
-Porvoz está dirigido principalmente a adultos mayores y pacientes que deben seguir tratamientos médicos constantes. El sistema está diseñado para ser simple, accesible y evitar procesos complejos, priorizando recordatorios claros y directos mediante llamadas de voz.
 
 ---
 
@@ -79,8 +45,9 @@ Llamadas automáticas generadas por un sistema de voz artificial.
 **Recordatorio de medicación:**  
 Aviso por llamada que informa al usuario sobre la toma de un medicamento.
 
-**Prototipo web:**  
-Versión inicial del sistema para validar la idea y funcionalidades.
+**Webapp:**  
+Aplicación web interactiva que se ejecuta en un navegador y permite validar la idea del sistema y sus funcionalidades principales mediante una experiencia de uso dinámica.
+
 
 ---
 
@@ -97,9 +64,10 @@ Los requisitos se obtendrán mediante técnicas de elicitación, documentando:
 
 ### Análisis de la competencia
 
-Existen aplicaciones como Medisafe, MyTherapy y CareZone, basadas principalmente en notificaciones móviles. Estas dependen de que el usuario revise el teléfono, lo cual no siempre ocurre en adultos mayores.
+Existen aplicaciones como Medisafe, MyTherapy y CareZone que ayudan a las personas a recordar sus medicamentos, pero todas dependen de notificaciones en el celular. Esto funciona solo si el paciente revisa el teléfono a tiempo, lo cual no siempre ocurre, especialmente en adultos que olvidan fácilmente sus dosis.
 
-Porvoz se diferencia al utilizar llamadas automáticas por voz, garantizando un recordatorio activo y directo, lo que mejora la adherencia al tratamiento y ofrece una ventaja competitiva clara.
+Porvoz es diferente y tan importante porque utiliza llamadas automáticas con inteligencia artificial para recordar los medicamentos directamente, sin depender de que el paciente vea el celular. Este enfoque garantiza que los recordatorios lleguen de manera activa y confiable, aumentando la adherencia al tratamiento y dando tranquilidad a los cuidadores. Ninguna de las otras aplicaciones ofrece este nivel de interacción directa y personalizada.
+
 
 ---
 
