@@ -156,7 +156,7 @@ Se presentará un diagrama que justifique la arquitectura propuesta.
       <em>Prueba 5</em>
     </td>
     <td align="center">
-      <img src="Prueba6.jpeg" width="300"><br>
+      <img src="prueba6.jpeg" width="300"><br>
       <em>Prueba 6</em>
     </td>
   </tr>
