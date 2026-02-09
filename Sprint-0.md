@@ -124,4 +124,40 @@ Se presentará un diagrama que justifique la arquitectura propuesta.
 
 **Demostración del prototipo de la webapp Porvoz**  
 [Ver video del prototipo en YouTube](https://www.youtube.com/watch?v=DaOQr-f9_S8)
+[Ver pagina de presentación](https://www.porvoz.com/watch?v=DaOQr-f9_S8)
 
+---
+
+## Pruebas de reuniones con Product owners
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="prueba1.jpeg" width="300"><br>
+      <em>Prueba 1</em>
+    </td>
+    <td align="center">
+      <img src="prueba2.jpg" width="300"><br>
+      <em>Prueba 2</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="prueba3.jpg" width="300"><br>
+      <em>Prueba 3</em>
+    </td>
+    <td align="center">
+      <img src="prueba4.jpg" width="300"><br>
+      <em>Prueba 4</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="prueba5.jpg" width="300"><br>
+      <em>Prueba 5</em>
+    </td>
+    <td align="center">
+      <img src="prueba6.jpeg" width="300"><br>
+      <em>Prueba 6</em>
+    </td>
+  </tr>
+</table>
