@@ -1,15 +1,4 @@
-# Sprint 0 – Documento Maestro
 
-## Proyecto Integrador 2
-
-**Integrantes del equipo:**
-- Luis Alfonso Agudelo Ramírez  
-- Julián Lara Aristizabal  
-- Matías Martínez Moreno  
-- Nathalia Cardoza  
-- Samuel Samper  
-
----
 
 ## Notas importantes
 
