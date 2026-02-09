@@ -136,23 +136,23 @@ Se presentará un diagrama que justifique la arquitectura propuesta.
       <em>Prueba 1</em>
     </td>
     <td align="center">
-      <img src="prueba2.jpg" width="300"><br>
+      <img src="prueba2.png" width="300"><br>
       <em>Prueba 2</em>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="prueba3.jpg" width="300"><br>
+      <img src="prueba3.png" width="300"><br>
       <em>Prueba 3</em>
     </td>
     <td align="center">
-      <img src="prueba4.jpg" width="300"><br>
+      <img src="prueba4.png" width="300"><br>
       <em>Prueba 4</em>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="prueba5.jpg" width="300"><br>
+      <img src="prueba5.png" width="300"><br>
       <em>Prueba 5</em>
     </td>
     <td align="center">
