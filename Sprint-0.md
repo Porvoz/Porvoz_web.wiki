@@ -420,7 +420,6 @@ El sistema será desarrollado siguiendo una estructura modular que facilite su e
 - Comentarios básicos en el código.
 - Posibilidad de ampliar funcionalidades en versiones posteriores.
 
-El MVP está diseñado para poder evolucionar hacia el producto completo definido en los 40 requisitos funcionales.
 ---
 
 ### 4.3 Modelado del Dominio
