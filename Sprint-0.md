@@ -286,43 +286,141 @@ Las historias seleccionadas para el Sprint 1 se toman directamente de este table
 ## 4. Diseño de la Arquitectura
 
 ### 4.1 Alcance
-El MVP de **Porvoz** tendrá como alcance principal el desarrollo de una **webapp funcional** que permita validar la solución propuesta frente al problema identificado.
 
-El MVP incluirá:
-- Funcionalidades esenciales para la gestión de usuarios.
-- Configuración básica de recordatorios de medicamentos.
-- Simulación o implementación inicial de llamadas automatizadas.
-- Visualización del estado de cumplimiento del tratamiento.
+El MVP de **Porvoz** va a tener como alcance el desarrollo de una webapp funcional que nos permitira validar la propuesta de valor principal de nuestro sistema: la generación de recordatorios de medicamentos mediante llamadas automatizadas simuladas y el registro del estado de cumplimiento.
 
-Quedan fuera del alcance del MVP:
-- Integraciones avanzadas con sistemas clínicos externos.
-- Escalabilidad a nivel productivo o comercial.
-- Certificaciones médicas o regulatorias.
+En esta fase no se van a implementar la totalidad de los 40 requisitos funcionales definidos para el producto final. Nuestro MVP se va a centrar únicamente en el flujo esencial, para que nos permita demostrar que:
+
+- Un cuidador puede configurar un medicamento.
+- El sistema puede generar un recordatorio programado.
+- Se puede simular la ejecución de una llamada.
+- Se puede registrar si la llamada fue atendida o no.
+- El cuidador puede visualizar el resultado.
+
+El objetivo del MVP es validar técnicamente el flujo principal del sistema y demostrar que la solución propuesta responde al problema identificado, sin incluir funcionalidades secundarias o avanzadas.
+
+Requisitos funcionales incluidos en el MVP:
+
+- RF-01 Registro de cuidadores
+- RF-02 Autenticación de cuidadores
+- RF-03 Cierre de sesión
+- RF-05 Creación de pacientes
+- RF-08 Asociación cuidador–paciente
+- RF-09 Registro de medicamentos
+- RF-12 Definición de dosis
+- RF-13 Definición de un horario básico (un horario diario)
+- RF-15 Programación automática de recordatorios
+- RF-17 Ejecución de llamadas automatizadas (simulada)
+- RF-18 Mensaje de voz simulado
+- RF-19 Registro del estado de la llamada
+- RF-20 Registro de fecha y hora de llamadas
+- RF-32 Asociación de llamadas a medicamentos
+- RF-23 Panel principal del cuidador (versión básica)
+- RF-33 Visualización de estado del tratamiento
+- RF-26 Validación básica de datos
+- RF-27 Manejo básico de errores
+- RF-29 Acceso desde navegador web
+- RF-31 Persistencia de información
+- RF-37 Acceso controlado a la información
+
+No incluiremos en el MVP:
+
+- Recuperación de contraseña (RF-04)
+- Edición y eliminación completa de pacientes (RF-06, RF-07)
+- Edición y eliminación de medicamentos (RF-10, RF-11)
+- Configuración avanzada de frecuencia (RF-14)
+- Gestión avanzada de agenda (RF-16)
+- Historial con filtros (RF-21, RF-22)
+- Notificaciones visuales avanzadas (RF-25)
+- Configuración de idioma o formato (RF-34)
+- Registro detallado de actividad (RF-35)
+- Soporte específico para demostraciones (RF-36, RF-40)
+- Diseño completamente optimizado responsive (solo adaptación básica)
+- Escenarios de múltiples pacientes complejos
 
 ---
 
 ### 4.2 Dimensiones del sistema y Requisitos No Funcionales
 
 #### Dimensiones del sistema
-- **Cantidad estimada de usuarios:**  
-  (Ejemplo: hasta 100 usuarios concurrentes en el MVP)
-- **Número de peticiones por segundo:**  
-  (Ejemplo: bajo volumen, enfocado en uso académico)
-- **Tiempos de respuesta esperados:**  
-  (Ejemplo: menos de 2 segundos para operaciones principales)
+Dado que nuestro MVP tiene como objetivo validar el flujo principal del sistema en un entorno un poco mas académico y con llamadas simuladas, las dimensiones previstas son limitadas y controladas.
 
-#### Requisitos no funcionales
-- **Seguridad:**  
-  Autenticación básica, protección de datos sensibles.
-- **Usabilidad:**  
-  Interfaz sencilla, orientada a adultos mayores y cuidadores.
-- **Accesibilidad:**  
-  Tipografías legibles, contraste adecuado, lenguaje claro.
-- **Disponibilidad:**  
-  Acceso a través de navegador web.
-- **Mantenibilidad:**  
-  Código modular y documentado.
+Cantidad estimada de usuarios:
 
+Se estima un máximo de 30 cuidadores registrados durante la fase MVP.
+Concurrencia simultánea esperada: entre 5 y 10 usuarios activos al mismo tiempo.
+El sistema no está diseñado en esta fase para soportar uso masivo ni despliegue comercial.
+
+Número de peticiones por segundo:
+
+Bajo volumen de tráfico, orientado a pruebas académicas.
+Se estima entre 2 y 10 peticiones por segundo en escenarios normales de uso.
+No se contemplan picos de alta demanda ni procesamiento en tiempo real de gran escala.
+
+Tiempos de respuesta esperados:
+
+- Inicio de sesión: menor a 2 segundos.
+- Registro de paciente o medicamento: menor a 2 segundos.
+- Carga del panel principal: máximo 3 segundos.
+- Registro de estado de llamada simulada: inmediato tras la ejecución.
+
+Requisitos no funcionales:
+
+Seguridad
+
+El MVP va a implementar un nivel básico de seguridad acorde a un entorno académico usando:
+
+- Autenticación mediante correo y contraseña.
+- Almacenamiento cifrado de contraseñas.
+- Control de acceso para que cada cuidador solo pueda visualizar su propia información.
+- Validación de sesiones activas.
+- Protección básica contra acceso no autorizado.
+
+No vamos a implementar mecanismos avanzados como autenticación multifactor ni vamos a utilizar auditorías de seguridad externas.
+
+Usabilidad
+
+Dado que el público objetivo incluye cuidadores y adultos mayores, la usabilidad es prioritaria para nosotros, incluso en el MVP:
+
+- Interfaz sencilla y clara.
+- Flujo lineal para registrar paciente y medicamento.
+- Panel principal con información resumida.
+- Mensajes explicativos en lenguaje no técnico.
+- Reducción de pasos innecesarios en la configuración.
+
+El sistema debe priorizar claridad sobre complejidad funcional.
+
+Accesibilidad
+
+El MVP contemplará criterios básicos de accesibilidad:
+
+- Tipografías legibles.
+- Tamaño de texto adecuado.
+- Buen contraste entre fondo y texto.
+- Diseño limpio y organizado.
+- Compatibilidad con navegadores modernos.
+- Adaptación básica a distintos tamaños de pantalla.
+
+No se implementarán estándares avanzados de accesibilidad certificados en esta fase.
+
+Disponibilidad
+
+- El sistema será accesible desde navegador web sin necesidad de instalación.
+- Funcionará en un entorno de despliegue académico o servidor de pruebas.
+- No se garantiza alta disponibilidad empresarial.
+- No se implementará infraestructura redundante en el MVP.
+
+Mantenibilidad
+
+El sistema será desarrollado siguiendo una estructura modular que facilite su evolución futura:
+
+- Separación entre frontend, backend y base de datos.
+- Código organizado por capas.
+- Uso de control de versiones.
+- Comentarios básicos en el código.
+- Posibilidad de ampliar funcionalidades en versiones posteriores.
+
+El MVP está diseñado para poder evolucionar hacia el producto completo definido en los 40 requisitos funcionales.
 ---
 
 ### 4.3 Modelado del Dominio
