@@ -20,7 +20,6 @@ Aplicación web de recordatorios de medicación mediante llamadas de voz con IA.
 - [Backlog y Story Mapping](https://trello.com/b/FVyaY6By/porvoz)
 - Ceremonias Scrum
 - Evidencias de Sprint
-- [Historias de usuario](Historias de usuario)
 
 ---
 
