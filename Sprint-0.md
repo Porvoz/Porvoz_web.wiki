@@ -347,23 +347,27 @@ En la siguiente figura se muestra el diagrama que representa las relaciones entr
 
 ### 4.4 Descripción de los Componentes
 
-El sistema Porvoz se compone de los siguientes componentes principales:
+El sistema **Porvoz** se compone de los siguientes componentes principales:
 
 - **Frontend Web:**  
-  Interfaz de usuario accesible desde navegador web.  
-  Tecnologías: (Ejemplo: HTML, CSS, JavaScript, React)
+  Interfaz de usuario accesible desde navegador web, encargada de la interacción con el cuidador para la gestión de pacientes, medicamentos y recordatorios. 
+ 
+  **Tecnologías:** HTML, CSS, Bootstrap y JavaScript.
 
 - **Backend / API:**  
-  Lógica de negocio y gestión de datos.  
-  Tecnologías: (Ejemplo: Node.js, Express, Django, etc.)
+  Componente responsable de la lógica de negocio, autenticación de usuarios, gestión de pacientes, medicamentos, recordatorios y el registro de llamadas.
+  
+  **Tecnologías:** Django (framework backend en Python).
 
 - **Base de Datos:**  
-  Almacenamiento de usuarios, pacientes, medicamentos y recordatorios.  
-  Tecnologías: (Ejemplo: PostgreSQL, MySQL, MongoDB)
+  Sistema de almacenamiento persistente que guarda la información de usuarios, pacientes, medicamentos, recordatorios y el historial de llamadas realizadas por el sistema. 
+ 
+  **Tecnologías:** MySQL.
 
-- **Servicio de Llamadas Automatizadas:**  
-  Componente encargado de generar llamadas o simulaciones de recordatorio.  
-  Tecnologías: (Ejemplo: API externa, IA, servicios de voz)
+- **Servicio de Llamadas Automatizadas con IA:**  
+  Componente encargado de generar llamadas automatizadas o simulaciones de recordatorios mediante mensajes de voz generados con inteligencia artificial. Para el MVP se utilizarán servicios de voz gratuitos o de prueba, priorizando soluciones open source o planes sin costo, con el fin de reducir gastos y validar la idea sin inversiones comerciales.  
+
+  **Tecnologías:** Servicios de generación de voz con IA gratuitos.
 
 ---
 
@@ -371,7 +375,9 @@ El sistema Porvoz se compone de los siguientes componentes principales:
 
 A continuación se presenta el diagrama de componentes que muestra la arquitectura general del sistema y la interacción entre sus módulos:
 
-**[Insertar diagrama de componentes aquí]**
+
+<img src="https://github.com/user-attachments/assets/78f8f8a6-5eeb-4183-bbfd-3b01bb0b79ca"
+     width="900">
 
 #### Justificación del diseño
 El diseño arquitectónico propuesto responde a:
