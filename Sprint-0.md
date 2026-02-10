@@ -389,7 +389,7 @@ El diseño arquitectónico propuesto responde a:
 
 **Demostración del prototipo de la webapp Porvoz**  
 - [Ver video del prototipo en YouTube](https://www.youtube.com/watch?v=DaOQr-f9_S8)
-- [Ver pagina de presentación](https://www.porvoz.com/watch?v=DaOQr-f9_S8)
+- [Ver pagina de presentación](https://www.porvoz.com/)
 
 ---
 
