@@ -274,11 +274,146 @@ Porvoz es diferente y tan importante porque utiliza llamadas automáticas con in
 
 El User Story Mapping y el Backlog del Producto del proyecto Porvoz se gestionan en un único tablero de Trello.
 
-En este tablero se organizan las historias de usuario en la columna To Do, cada una con su descripción y con etiquetas de prioridad basadas en la metodología MoSCoW (Must have, Should have, Could have, Won’t have).
+En este tablero se organizan las épicas en la columna To Do, cada una con su descripción y con etiquetas de prioridad basadas en la metodología MoSCoW (Must have, Should have, Could have, Won’t have).
 
-- [Enlace al tablero de Trello](https://trello.com/b/FVyaY6By/porvoz)
+[Enlace al tablero de Trello](https://trello.com/b/FVyaY6By/porvoz)
 
-Las historias seleccionadas para el Sprint 1 se toman directamente de este tablero, de acuerdo con la prioridad y la capacidad del equipo
+Las historias seleccionadas para el Sprint 1 son las siguientes (se toman de este tablero):
+
+### HU-01 – Registrar medicamentos
+Como familiar, quiero registrar medicamentos con horario y dosis para que el sistema envíe recordatorios automáticos.
+
+**Tareas**
+* Diseñar formulario simple de medicamentos
+* Crear modelo de base de datos
+* Validar horarios y duplicados
+* Guardar medicamento asociado al paciente </br>
+
+**Criterios de aceptación**
+* Se puede registrar nombre, dosis y horario
+* No permite horarios inválidos
+* El medicamento queda activo para recordatorios
+
+**Estimación de esfuerzo**
+5 puntos
+
+**Responsable**
+Equipo Backend / Frontend
+<br>
+<br>
+
+### HU-02 – Editar o pausar medicamentos
+Como familiar, quiero editar o pausar un medicamento para adaptarme a cambios médicos.
+
+**Tareas**
+* Habilitar edición de medicamento
+* Implementar opción de pausar/reactivar
+* Actualizar estado en base de datos
+
+**Criterios de aceptación**
+* Se pueden modificar horarios y dosis
+* Un medicamento pausado no genera recordatorios
+* Los cambios se guardan correctamente
+
+**Estimación de esfuerzo**
+
+3 puntos
+
+**Responsable**
+
+Equipo Backend
+<br>
+<br>
+
+### HU-04 – Llamadas automáticas con IA
+Como paciente, quiero recibir llamadas automáticas en español para recordar tomar mi medicamento.
+
+**Tareas**
+* Integrar proveedor de llamadas (Twilio/Vonage)
+* Configurar mensaje base en español
+* Disparar llamada según horario
+
+**Criterios de aceptación**
+* El paciente recibe la llamada en el horario configurado
+* El mensaje menciona el medicamento
+* La llamada se registra en el sistema
+
+**Estimación de esfuerzo**
+
+8 puntos
+
+**Responsable**
+
+Equipo Backend / Integraciones
+<br>
+<br>
+
+### HU-05 – Registrar confirmación de toma
+Como sistema, quiero registrar si el paciente confirmó la toma del medicamento para medir la adherencia.
+
+**Tareas**
+* Capturar respuesta del paciente (sí/no)
+* Guardar respuesta en base de datos
+* Asociar respuesta a medicamento y horario
+
+**Criterios de aceptación**
+* La respuesta queda registrada correctamente
+* Se diferencia entre confirmado y no confirmado
+* La información es accesible para el dashboard
+
+**Estimación de esfuerzo**
+
+5 puntos
+
+**Responsable**
+
+Equipo Backend
+<br>
+<br>
+
+### HU-09 – Detectar respuestas negativas
+Como sistema, quiero identificar respuestas negativas o ausencia de respuesta para activar acciones automáticas.
+
+**Tareas**
+* Definir tipos de respuesta
+* Implementar lógica de detección
+* Registrar evento de alerta
+
+**Criterios de aceptación**
+* El sistema identifica correctamente respuestas negativas
+* Se genera un evento de alerta
+* El evento queda registrado
+
+**Estimación de esfuerzo**
+
+3 puntos
+
+**Responsable**
+
+Equipo Backend
+<br>
+<br>
+
+### HU-11 – Dashboard básico de seguimiento
+Como familiar, quiero ver un dashboard con el historial de tomas para monitorear la adherencia al tratamiento.
+
+**Tareas**
+* Diseñar vista básica del dashboard
+* Consultar historial desde la base de datos
+* Mostrar estado de cada medicamento
+
+**Criterios de aceptación**
+* Se visualiza el historial de tomas
+* Se identifica claramente tomado / no tomado
+* La información es clara y legible
+
+**Estimación de esfuerzo**
+
+5 puntos
+
+**Responsable**
+
+Equipo Frontend
 
 
 ---
