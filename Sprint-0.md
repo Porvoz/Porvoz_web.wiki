@@ -664,3 +664,10 @@ El diseño arquitectónico propuesto responde a:
     </td>
   </tr>
 </table>
+
+
+Durante el desarrollo del **Sprint 0** se realizaron dos reuniones virtuales con los Product Owners del proyecto **Porvoz**, cada una con una duración aproximada de **30 minutos**. Estas reuniones tuvieron como objetivo alinear al equipo de desarrollo con la visión del producto, aclarar expectativas y definir el alcance inicial del proyecto para el semestre académico.
+
+En la **primera reunión**, los Product Owners presentaron el contexto general del proyecto, explicando la problemática que se desea abordar y la idea principal de la solución. En este espacio se discutieron los **acuerdos iniciales**, las expectativas del cliente y el objetivo del producto a desarrollar durante el semestre. Asimismo, se aclaró que el enfoque sería un **MVP en forma de webapp**, orientado a la validación de la idea, sin compromisos comerciales ni implementación a nivel de producción.
+
+La **segunda reunión** se centró en una **ronda de preguntas** por parte del equipo de desarrollo, orientadas principalmente al **Sprint 0**. Se resolvieron dudas relacionadas con el alcance funcional, las prioridades del producto y las funcionalidades mínimas esperadas. Esta sesión permitió concretar qué se desarrollará durante el semestre, delimitar responsabilidades y asegurar una comprensión común entre el cliente y el equipo sobre los entregables y objetivos del proyecto.
