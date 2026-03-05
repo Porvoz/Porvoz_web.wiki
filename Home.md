@@ -12,7 +12,7 @@ Esto mejora la adherencia al tratamiento, reduce riesgos de salud y brinda mayor
 - 📙 [Sprint 2](Sprint-2)
 - 📕 [Sprint 3](Sprint-3)
 - 📓 [Sprint 4](Sprint-4)
-
+- [Backlog](https://trello.com/b/FVyaY6By/porvoz)
 
 **Integrantes del equipo:**
 - Luis Alfonso Agudelo Ramírez  
