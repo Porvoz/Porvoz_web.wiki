@@ -120,6 +120,6 @@ Las historias de usuario comprometidas para el Sprint 1 fueron implementadas en 
 |--|--|
 | ![](prueba_reunion.png) | ![](prueba_reunion2.png) |
 | ![](prueba_reunion3.png) | ![](prueba_reunion4.png) |
-| ![](prueba_reunion4.png) | ![](prueba_reunion4.png) |
-| ![](prueba_reunion4.png) | ![](prueba_reunion4.png) |
+| ![](pr.png) | ![](prueb4.png) |
+| ![](prueba_reu4.png) | ![](pruebn4.png) |
 
