@@ -45,7 +45,7 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 ---
 # 2. Pruebas Funcionales Manuales
 
- se diseñaron y ejecutaron 54 casos de prueba distribuidos en 18 historias de usuario. Cada caso de prueba fue construido a partir de los criterios de aceptación que se encuentran en nuestro backlog. Todos los casos fueron ejecutados manualmente en el entorno de desarrollo local.
+ se diseñaron y ejecutaron 53 casos de prueba distribuidos en 18 historias de usuario. Cada caso de prueba fue construido a partir de los criterios de aceptación que se encuentran en nuestro backlog. Todos los casos fueron ejecutados manualmente en el entorno de desarrollo local.
 
 ---
 
@@ -57,7 +57,6 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 - Dado que un usuario no tiene cuenta, cuando completa el formulario con correo y contraseña válidos, entonces la cuenta se crea y puede iniciar sesión.
 - Dado que un usuario tiene cuenta, cuando ingresa credenciales correctas, entonces accede al dashboard.
 - Dado que un usuario está autenticado, cuando hace clic en cerrar sesión, entonces la sesión termina y es redirigido al login.
-- Dado que un usuario no está autenticado, cuando intenta acceder a una URL protegida, entonces es redirigido al login.
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
@@ -66,7 +65,6 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 | CP-00-03 | Login con credenciales correctas | cumple | _(imagen)_ |
 | CP-00-04 | Login con contraseña incorrecta muestra error | cumple | _(imagen)_ |
 | CP-00-05 | Cierre de sesión redirige al login | cumple | _(imagen)_ |
-| CP-00-06 | Acceso a URL protegida sin sesión redirige al login | cumple | _(imagen)_ |
 
 ---
 
