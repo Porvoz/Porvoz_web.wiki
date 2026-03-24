@@ -243,7 +243,7 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-21-01 | Registro exitoso con datos válidos | cumple | _(imagen)_ |
+| CP-21-01 | Registro exitoso con datos válidos | cumple | ![Image](https://github.com/user-attachments/assets/831a0496-1c62-43ae-881f-a82912b401f4)|
 | CP-21-02 | Registro con correo inválido muestra error | cumple | _(imagen)_ |
 | CP-21-03 | Registro con campos vacíos muestra validaciones | cumple | _(imagen)_ |
 | CP-21-04 | Login exitoso posterior al registro | cumple | _(imagen)_ |
