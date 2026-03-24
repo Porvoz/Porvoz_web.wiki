@@ -212,8 +212,8 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-18-01 | Botón de guía redirige correctamente | cumple | _(imagen)_ |
-| CP-18-02 | Página de guía carga con contenido de ayuda | cumple | _(imagen)_ |
+| CP-18-01 | Botón de guía redirige correctamente | cumple | ![](guia0.png)|
+| CP-18-02 | Página de guía carga con contenido de ayuda | cumple |![](guia1.png)|
 
 ---
 
@@ -228,9 +228,9 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-20-01 | Login con credenciales correctas | cumple | _(imagen)_ |
-| CP-20-02 | Login con contraseña incorrecta muestra error | cumple | _(imagen)_ |
-| CP-20-03 | Login con usuario inexistente muestra error | cumple | _(imagen)_ |
+| CP-20-01 | Login con credenciales correctas | cumple |  ![](dashboard0.png)|
+| CP-20-02 | Login con contraseña incorrecta muestra error | cumple | ![](dashboard2.png)|
+| CP-20-03 | Login con usuario inexistente muestra error | cumple | ![](dashboard2.png)|
 
 ---
 
