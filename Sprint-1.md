@@ -45,7 +45,7 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 ---
 # 2. Pruebas Funcionales Manuales
 
-Durante el Sprint 1 se diseñaron y ejecutaron 54 casos de prueba distribuidos en 18 historias de usuario. Cada caso de prueba fue construido a partir de los criterios de aceptación que se encuentran en nuestro backlog. Todos los casos fueron ejecutados manualmente en el entorno de desarrollo local.
+ se diseñaron y ejecutaron 54 casos de prueba distribuidos en 18 historias de usuario. Cada caso de prueba fue construido a partir de los criterios de aceptación que se encuentran en nuestro backlog. Todos los casos fueron ejecutados manualmente en el entorno de desarrollo local.
 
 ---
 
@@ -358,23 +358,14 @@ Se ejecutaron los 54 casos de prueba diseñados para el Sprint 1, cubriendo la t
 
 ## 2.2 Tests Automatizados
 
-Además de las pruebas manuales, se implementó una suite de **51 tests automatizados unitarios** que validan la lógica de negocio de la capa de servicios. Estos tests ejecutan la lógica sin interfaz HTTP, validando reglas de negocio de forma aislada y repetible.
-
-### Metodología
-
+Además de las pruebas manuales, se implementaron **51 tests automatizados unitarios** que validan la lógica de negocio de la capa de servicios. Estos tests ejecutan la lógica sin interfaz HTTP, validando reglas de negocio de forma aislada y repetible.
 **Framework utilizado:** Django TestCase (testing framework nativo de Django)
-
-**Estructura:**
-- Cada módulo tiene su propia clase de test separada
-- Tests organizados por dominio: Core, Pacientes, Medicamentos, Notificaciones, Llamadas
-- Uso de transacciones en base de datos mock para noafectar nuestra base de datos
-
-### Cobertura por Dominio
+### Los tests estan organizados por dominios
 
 | Dominio | Cantidad | Ejemplos de Casos |
 |---------|----------|-------------------|
 | **Core Services** | 13 tests | Validación de edad (mín 10 años), cambio de plan (freemium/growth/multi_business), registro de usuario con plan expiration |
-| **Pacientes Service** | 13 tests | Crear paciente, crear enfermedad, verificar duplicados por teléfono, búsqueda sin tildes, validación de es_usuario_mismo |
+| **Pacientes Service** | 13 tests | Crear paciente, crear enfermedad, verificar duplicados por teléfono, búsqueda sin tildes|
 | **Medicamentos Service** | 8 tests | Crear medicamento con horario específico, crear medicamento cada X horas, actualizar dosis y horarios |
 | **Notificaciones Service** | 13 tests | Crear notificación (sistema/recordatorio/alerta), marcar leída/no leída, marcar todas como leídas, eliminar una/múltiples, filtrado, estadísticas |
 | **Llamadas Service** | 4 tests | Crear llamada programada, ejecutar llamada automática, registrar respuesta confirmada, respuesta negada crea alerta |
@@ -426,7 +417,7 @@ Esto hace que el código sea consistente y fácil de mantener.
 
 Usamos dos herramientas para verificar que el código esté limpio y bien formateado:
 
-**flake8** es un verificador que lee el código y detecta problemas de estilo: líneas demasiado largas, imports que no se usan, espacios en blanco irregulares, etc. Es la herramienta estándar en la comunidad Python.
+**flake8** es un verificador que lee el código y detecta problemas de estilo: líneas demasiado largas, imports que no se usan, espacios en blanco irregulares, etc. Es una herramienta estándar en la comunidad Python.
 
 **black** es un formateador automático. A diferencia de flake8 que solo reporta, black corrige directamente los problemas ejecutando un simple comando.
 
@@ -447,14 +438,10 @@ Bandit escaneó 4886 líneas de código y reportó:
 - **Vulnerabilidades medias:** 0
 - **Warnings bajos:** 13 (informativos, sin riesgo real)
 
-También verificamos manualmente que las dependencias están actualizadas: Django 5.2.4, djangorestframework 3.16.1, django-cors-headers 4.9.0, pillow 11.3.0. Ninguna tiene vulnerabilidades conocidas.
-
 El código es seguro. No hay secretos escritos, los datos se validan, usamos las funciones seguras de Django para autenticación.
 
 ---
-# 4. 
-
-## Lo que hicimos en sprint 1
+# 4. Lo que hicimos en sprint 1
 
  Los cuidadores pueden:
 
@@ -470,7 +457,7 @@ El código es seguro. No hay secretos escritos, los datos se validan, usamos las
 
 cada dominio (pacientes, medicamentos, notificaciones) es independiente, lo que facilita agregar nuevas funciones.
 
-**Gestión del código:** Todo en Git con dos ramas: `main` tiene un commit limpio de "Sprint 1 completo" (imagen de producción), `development` tiene el historial detallado de cada cambio.
+**Gestión del código:** Todo en Git con dos ramas: `main` y `development` que tiene el historial detallado de cada cambio.
 
 ## Qué Viene en Sprint 2
 
