@@ -484,8 +484,17 @@ La funcionalidad principal que falta es **las llamadas automáticas de voz**. En
 
 # Evidencias de Ceremonias – Sprint 1
 
-| | |
-|---|---|
-| ![](prueba_reunion.png) | ![](prueba_reunion2.png) |
-| ![](prueba_reunion3.png) | ![](prueba_reunion4.png) |
-| ![](prueba_reunion5.png) | |
+<table>
+  <tr>
+    <td><img src="prueba_reunion.png" width="300"/></td>
+    <td><img src="prueba_reunion2.png" width="300"/></td>
+  </tr>
+  <tr>
+    <td><img src="prueba_reunion3.png" width="300"/></td>
+    <td><img src="prueba_reunion4.png" width="300"/></td>
+  </tr>
+  <tr>
+    <td><img src="prueba_reunion5.png" width="300"/></td>
+    <td></td>
+  </tr>
+</table>
