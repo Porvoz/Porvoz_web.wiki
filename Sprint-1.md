@@ -193,10 +193,10 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-19-01 | Plegar sidebar correctamente | cumple | _(imagen)_ |
-| CP-19-02 | Desplegar sidebar correctamente | cumple | _(imagen)_ |
-| CP-19-03 | Estado del sidebar persiste entre páginas | cumple | _(imagen)_ |
-| CP-19-04 | Todas las opciones principales visibles | cumple | _(imagen)_ |
+| CP-19-01 | Plegar sidebar correctamente | cumple |<img width="153" height="283" alt="image" src="https://github.com/user-attachments/assets/a3dfc9af-cf30-43ea-96dd-9435c2ff6501" />|
+| CP-19-02 | Desplegar sidebar correctamente | cumple |<img width="363" height="436" alt="image" src="https://github.com/user-attachments/assets/e93e0a01-1338-469e-8307-ac28bdedf6fb" />|
+| CP-19-03 | Estado del sidebar persiste entre páginas | cumple |<img width="594" height="258" alt="image" src="https://github.com/user-attachments/assets/900c69a3-796f-4064-b6cc-91f2f67e96b6" />|
+| CP-19-04 | Todas las opciones principales visibles | cumple |<img width="283" height="910" alt="image" src="https://github.com/user-attachments/assets/88991883-f0d1-49ef-bffa-f5b804ab1899" />|
 
 ---
 
@@ -315,8 +315,8 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-25-01 | Eliminar una notificación individual | cumple | _(imagen)_ |
-| CP-25-02 | Eliminar múltiples notificaciones seleccionadas | cumple | _(imagen)_ |
+| CP-25-01 | Eliminar una notificación individual | cumple |<img width="481" height="258" alt="image" src="https://github.com/user-attachments/assets/f7642646-5f06-4924-afec-b13ae9292136" />|
+| CP-25-02 | Eliminar múltiples notificaciones seleccionadas | cumple |<img width="1583" height="277" alt="image" src="https://github.com/user-attachments/assets/7e40e99d-c5bc-4f68-9de7-ccc1978efc6e" />|
 
 ---
 
@@ -330,8 +330,8 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-26-01 | Agregar condición médica al crear paciente | cumple | _(imagen)_ |
-| CP-26-02 | Modificar condición desde editar paciente | cumple | _(imagen)_ |
+| CP-26-01 | Agregar condición médica al crear paciente | cumple |<img width="852" height="282" alt="image" src="https://github.com/user-attachments/assets/65f25b53-e398-4c8e-acc2-a417cc01a8bb" />|
+| CP-26-02 | Modificar condición desde editar paciente | cumple |<img width="1116" height="668" alt="image" src="https://github.com/user-attachments/assets/3143908b-2e70-46eb-a169-e14cc8076b97" />|
 
 ---
 
