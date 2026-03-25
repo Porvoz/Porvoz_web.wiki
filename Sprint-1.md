@@ -61,7 +61,7 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
 | CP-00-01 | Registro exitoso con datos válidos | cumple | _(imagen)_ |
-| CP-00-02 | Registro con correo duplicado muestra error | cumple | _(imagen)_ |
+| CP-00-02 | Registro con correo duplicado muestra error | cumple | _(imagen)_] |
 | CP-00-03 | Login con credenciales correctas | cumple | _(imagen)_ |
 | CP-00-04 | Login con contraseña incorrecta muestra error | cumple | _(imagen)_ |
 | CP-00-05 | Cierre de sesión redirige al login | cumple | _(imagen)_ |
@@ -97,9 +97,9 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-01-01 | Registro de medicamento con datos válidos | cumple | _(imagen)_ |
-| CP-01-02 | Registro con horario inválido muestra error | cumple | _(imagen)_ |
-| CP-01-03 | Medicamento registrado aparece como activo | cumple | _(imagen)_ |
+| CP-01-01 | Registro de medicamento con datos válidos | cumple | <img width="635" height="751" alt="image" src="https://github.com/user-attachments/assets/0a681d70-58d6-49f6-8400-901eecd160a6" /> |
+| CP-01-02 | Registro con horario inválido muestra error | cumple | <img width="576" height="743" alt="image" src="https://github.com/user-attachments/assets/98a74dd8-33cc-4e19-98b6-28c1956edf2a" /> |
+| CP-01-03 | Medicamento registrado aparece como activo | cumple | <img width="1467" height="755" alt="image" src="https://github.com/user-attachments/assets/b4e0910f-5b94-4e5b-b5fd-6482d4bdc11a" /> |
 
 ---
 
@@ -114,9 +114,9 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-02-01 | Edición de dosis de medicamento | cumple | _(imagen)_ |
-| CP-02-02 | Pausar medicamento activo | cumple | _(imagen)_ |
-| CP-02-03 | Reactivar medicamento pausado | cumple | _(imagen)_ |
+| CP-02-01 | Edición de dosis de medicamento | cumple | <img width="1251" height="578" alt="image" src="https://github.com/user-attachments/assets/7df6cec6-6d9f-4e4b-83c2-4ceff02cc469" /> |
+| CP-02-02 | Pausar medicamento activo | No cumple | <img width="609" height="750" alt="image" src="https://github.com/user-attachments/assets/4b75d4b5-c4a1-4f81-94ac-eb562995837e" /> |
+| CP-02-03 | Reactivar medicamento pausado | No cumple | <img width="609" height="750" alt="image" src="https://github.com/user-attachments/assets/d688d77f-e576-45ba-912e-15036f1d0cf0" /> |
 
 ---
 
@@ -131,9 +131,9 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-03-01 | Crear paciente y vincularlo al cuidador | cumple | _(imagen)_ |
-| CP-03-02 | Aislamiento de pacientes entre cuidadores | cumple | _(imagen)_ |
-| CP-03-03 | Listado de pacientes propios visible | cumple | _(imagen)_ |
+| CP-03-01 | Crear paciente y vincularlo al cuidador | cumple | <img width="1459" height="747" alt="image" src="https://github.com/user-attachments/assets/7ee87a0f-9cbb-458d-870a-29431b809582" /> |
+| CP-03-02 | Aislamiento de pacientes entre cuidadores | cumple | <img width="1458" height="750" alt="image" src="https://github.com/user-attachments/assets/a8ae60b2-ca17-45f7-9f14-46a9448c8e9d" /> |
+| CP-03-03 | Listado de pacientes propios visible | cumple | <img width="1457" height="749" alt="image" src="https://github.com/user-attachments/assets/c1810877-140a-4888-ad4e-2946958e1646" /> |
 
 ---
 
@@ -177,8 +177,8 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-16-01 | Campo de plan visible en perfil de usuario | cumple | _(imagen)_ |
-| CP-16-02 | Vista de planes muestra información correcta | cumple | _(imagen)_ |
+| CP-16-01 | Campo de plan visible en perfil de usuario | cumple |<img width="1452" height="746" alt="image" src="https://github.com/user-attachments/assets/9b6e9fb5-0c85-4ea3-adff-910d6d6849df" /> |
+| CP-16-02 | Vista de planes muestra información correcta | cumple | <img width="1459" height="746" alt="image" src="https://github.com/user-attachments/assets/83f942a0-5a46-424b-9066-eb6b041fea24" /> |
 
 ---
 
@@ -346,9 +346,9 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-28-01 | Edición de datos generales del paciente | cumple | _(imagen)_ |
-| CP-28-02 | Restricciones para paciente es_usuario_mismo | cumple | _(imagen)_ |
-| CP-28-03 | Confirmación visible tras guardar cambios | cumple | _(imagen)_ |
+| CP-28-01 | Edición de datos generales del paciente | cumple | <img width="1459" height="713" alt="image" src="https://github.com/user-attachments/assets/80ff1cec-58f6-4766-b448-daec963e2012" /> |
+| CP-28-02 | Restricciones para paciente es_usuario_mismo | cumple | <img width="885" height="525" alt="image" src="https://github.com/user-attachments/assets/c83e6ccd-8d2c-4fc5-b39f-86abbec9dced" /> |
+| CP-28-03 | Confirmación visible tras guardar cambios | cumple | <img width="890" height="747" alt="image" src="https://github.com/user-attachments/assets/bb9e7196-62db-455c-9835-0daa0a7aac5e" /> |
 
 ---
 
