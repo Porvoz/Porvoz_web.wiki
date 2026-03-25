@@ -79,10 +79,10 @@ Porvoz permite registrar pacientes, configurar medicamentos con dosis y horarios
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-14-01 | Formulario de perfil visible con datos pre-cargados | cumple | _(imagen)_ |
-| CP-14-02 | Edición y guardado de datos básicos | cumple | _(imagen)_ |
-| CP-14-03 | Subida de foto de perfil | cumple | _(imagen)_ |
-| CP-14-04 | Cambio de contraseña desde sección de perfil | cumple | _(imagen)_ |
+| CP-14-01 | Formulario de perfil visible con datos pre-cargados | cumple |<img width="1681" height="529" alt="image" src="https://github.com/user-attachments/assets/ace937e3-d2fd-488d-9131-5535a82b7175" />|
+| CP-14-02 | Edición y guardado de datos básicos | cumple |<img width="1681" height="529" alt="image" src="https://github.com/user-attachments/assets/2564208e-3c06-4a5d-b878-e190128404ed" />|
+| CP-14-03 | Subida de foto de perfil | cumple |<img width="294" height="84" alt="image" src="https://github.com/user-attachments/assets/944ee2c7-6e8e-498e-bd77-d7c97700bb79" />|
+| CP-14-04 | Cambio de contraseña desde sección de perfil | cumple |<img width="709" height="555" alt="image" src="https://github.com/user-attachments/assets/409fe1fb-bfd1-48bc-9848-e5f3e4ba3b0a" />|
 
 ---
 
