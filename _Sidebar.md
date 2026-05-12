@@ -10,8 +10,7 @@ Aplicación web de recordatorios de medicación mediante llamadas de voz con IA.
 - 🟢 [Sprint 0 ](Sprint-0)
 - 🔵 [Sprint 1](Sprint-1)
 - 🟡 [Sprint 2](Sprint-2)
-- 🟠 [Sprint 3](Sprint-3)
-- 🔴 [Sprint 4](Sprint-4)
+- 🟠 [Sprint final](Sprint-final)
 - [Backlog](https://trello.com/b/FVyaY6By/porvoz)
 
 ---
