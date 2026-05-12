@@ -10,8 +10,7 @@ Esto mejora la adherencia al tratamiento, reduce riesgos de salud y brinda mayor
 - 📘 [Sprint 0](Sprint-0)
 - 📗 [Sprint 1](Sprint-1)
 - 📙 [Sprint 2](Sprint-2)
-- 📕 [Sprint 3](Sprint-3)
-- 📓 [Sprint 4](Sprint-4)
+- 📕 [Sprint final](Sprint-final)
 - [Backlog](https://trello.com/b/FVyaY6By/porvoz)
 
 **Integrantes del equipo:**
