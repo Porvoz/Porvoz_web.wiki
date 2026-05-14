@@ -358,7 +358,13 @@ El despliegue es mantenible y escalable. La aplicacion esta dockerizada en 6 ser
 ---
 ## 5.4 Documentacion de Despliegue
 
-La documentacion esta completa en [README.md](./README.md), [.env.example](./.env.example), [docker-compose.yml](./docker-compose.yml), [architecture.md](./architecture.md) y [deployment.md](./deployment.md). Los pasos son: clonar el repositorio, configurar `.env` con las credenciales, ejecutar `docker-compose up -d`, correr migraciones con `docker-compose exec web python manage.py migrate` y acceder por HTTP al IP publico.
+  La documentacion esta completa en [README.md](https://github.com/Porvoz/Porvoz_web/blob/main/README.md),
+  [.env.example](https://github.com/Porvoz/Porvoz_web/blob/main/.env.example),
+  [docker-compose.yml](https://github.com/Porvoz/Porvoz_web/blob/main/docker-compose.yml),
+  [docs/architecture.md](https://github.com/Porvoz/Porvoz_web/blob/main/docs/architecture.md) y
+  [docs/deployment.md](https://github.com/Porvoz/Porvoz_web/blob/main/docs/deployment.md). Los pasos son: clonar el repositorio,
+  configurar `.env` con las credenciales, ejecutar `docker-compose up -d`, correr migraciones con `docker-compose exec web python        
+  manage.py migrate` y acceder por HTTP al IP publico.
 
 ---
 
