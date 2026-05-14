@@ -326,7 +326,7 @@ Si surge alguna duda mas especifica, la app tambien tiene un sistema de tickets 
 
 Tambien, para los usuarios nuevos, al inicio del login hay un video corto mostrando el funcionamiento general de la plataforma: como registrar un paciente, agregar medicamentos, revisar llamadas y manejar alertas. La idea es que el usuario entienda rapido el flujo principal de la aplicacion.
 
-Para entregar al Product Owner se preparan tres cosas: un documento privado con credenciales y datos tecnicos importantes, compartido por un medio seguro; un manual general de uso para cuidadores y administradores, disponible en [este PDF](https://tulink.com/manual.pdf); y un [video en YouTube](https://youtube.com/tuvideo) mostrando todo el flujo de la aplicacion funcionando de principio a fin.
+Para entregar al Product Owner se preparan tres cosas: un documento privado con credenciales y datos tecnicos importantes, compartido por un medio seguro; un [Documento entrega final](Documento-Entrega-Final); y un [video en YouTube](https://youtube.com/tuvideo) mostrando todo el flujo de la aplicacion funcionando de principio a fin.
 
 
 ---
