@@ -18,6 +18,7 @@
 
 # Tabla de Contenidos
 
+- [Aviso Importante y Alcance del Documento](#aviso-importante-y-alcance-del-documento)
 1. [Resumen Ejecutivo](#1-resumen-ejecutivo)
 2. [El Problema](#2-el-problema)
 3. [Misión, Visión y Valores](#3-misión-visión-y-valores)
@@ -30,13 +31,10 @@
 10. [Seguridad y Cumplimiento](#10-seguridad-y-cumplimiento)
 11. [Despliegue e Infraestructura](#11-despliegue-e-infraestructura)
 12. [Historias de Usuario Entregadas](#12-historias-de-usuario-entregadas)
-13. [Pruebas de Usabilidad](#13-pruebas-de-usabilidad)
-14. [Métricas de Calidad y Resultados](#14-métricas-de-calidad-y-resultados)
-15. [Roadmap y Mejoras Futuras](#15-roadmap-y-mejoras-futuras)
-16. [Recursos y Documentación Disponible](#16-recursos-y-documentación-disponible)
-17. [Equipo](#17-equipo)
-18. [Cierre y Siguientes Pasos](#18-cierre-y-siguientes-pasos)
-19. [Glosario y Referencias](#19-glosario-y-referencias)
+13. [Roadmap y Mejoras Futuras](#13-roadmap-y-mejoras-futuras)
+14. [Equipo](#14-equipo)
+15. [Cierre y Siguientes Pasos](#15-cierre-y-siguientes-pasos)
+16. [Glosario y Referencias](#16-glosario-y-referencias)
 
 ---
 
