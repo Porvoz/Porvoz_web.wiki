@@ -266,12 +266,12 @@ Las pruebas se ejecutaron con cuidadores reales usando el protocolo definido: 8 
 | T2 Llamada no contestada | 7 / 8 | 1.76 min | Si |
 | T3 Entender alerta | 6 / 8 | 1.5 min | Si |
 | T4 Cambiar horario | 6 / 8 | 2 min | Si |
-| T5 Segundo medicamento | 5 / 8 | 5.3 min | Si / No |
-| T6 Historial semana | 7 / 8 | 1.36 min | Si / No |
+| T5 Segundo medicamento | 5 / 8 | 5.3 min | No |
+| T6 Historial semana | 7 / 8 | 1.36 min | Si |
 | T7 Actualizar telefono | 6 / 8 | 2 min | Si |
 | T8 Cerrar y volver | 6 / 8 | 1.2 min | Si |
-|**Tasa de éxito general: 76.6%** (49/64 tareas completadas sin ayuda) | Meta >= 75% |
-
+| **Tasa de éxito general: 76.6%** (49/64 tareas completadas sin ayuda) | **Meta >= 75%**  |**Tiempo promedio general: 2.36 min** | **Si** |
+**Tiempo promedio general: 2.36 min** 
 **Satisfacción general (1-5):** No reportada en los datos — **Tasa de abandono:** ~23.4% (15/64 intentos requirieron ayuda)
 
 **Principales hallazgos:**
