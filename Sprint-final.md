@@ -264,8 +264,8 @@ Las pruebas se ejecutaron con cuidadores reales usando el protocolo definido: 8 
 |-------|-----------------------|-----------------|-------------|
 | T1 Registrar paciente | 6 / 8 | 3.76 min | Si |
 | T2 Llamada no contestada | 7 / 8 | 1.76 min | Si |
-| T3 Entender alerta | ___ / 8 | ___ min | Si / No |
-| T4 Cambiar horario | ___ / 8 | ___ min | Si / No |
+| T3 Entender alerta | 6 / 8 | 1.5 min | Si |
+| T4 Cambiar horario | 6 / 8 | 2 min | Si |
 | T5 Segundo medicamento | ___ / 8 | ___ min | Si / No |
 | T6 Historial semana | ___ / 8 | ___ min | Si / No |
 | T7 Actualizar telefono | ___ / 8 | ___ min | Si / No |
