@@ -271,7 +271,7 @@ Las pruebas se ejecutaron con cuidadores reales usando el protocolo definido: 8 
 | T7 Actualizar telefono | 6 / 8 | 2 min | Si |
 | T8 Cerrar y volver | 6 / 8 | 1.2 min | Si |
 | **Tasa de éxito general: 76.6%** (49/64 tareas completadas sin ayuda) | **Meta >= 75%**  |**Tiempo promedio general: 2.36 min** | **Si** |
-**Tiempo promedio general: 2.36 min** 
+
 **Satisfacción general (1-5):** No reportada en los datos — **Tasa de abandono:** ~23.4% (15/64 intentos requirieron ayuda)
 
 **Principales hallazgos:**
