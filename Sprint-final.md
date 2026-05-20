@@ -189,19 +189,19 @@ Las pruebas se ejecutaron con cuidadores reales usando el protocolo definido: 8 
 
 ### T1 — Registrar un paciente nuevo con medicamento y horario
 
-- Participantes que completaron sin ayuda: ___ / 8
-- Tiempo promedio: ___ min (meta: <= 4 min)
-- Errores de navegacion frecuentes: COMPLETA
-- Observaciones: COMPLETA
+- Participantes que completaron sin ayuda: 6 / 8
+- Tiempo promedio: 3.76 min (meta: <= 4 min)
+- Errores de navegacion frecuentes: Iniciar y Terminar el Flujo
+- Observaciones: La gran Mayoría de participantes parecían nativos de la app por la facilidad con la que se desenvolvieron 
 
 ---
 
 ### T2 — Consultar una llamada que no fue contestada
 
-- Participantes que completaron sin ayuda: ___ / 8
-- Tiempo promedio: ___ min (meta: <= 3 min)
-- Errores de navegacion frecuentes: COMPLETA
-- Observaciones: COMPLETA
+- Participantes que completaron sin ayuda: 7 / 8
+- Tiempo promedio: 1.76 min (meta: <= 3 min)
+- Errores de navegacion frecuentes: No hubieron, la gran mayoría de participantes de movieron con facilidad
+- Observaciones: Las consultas se hicieron de forma intuitiva y sin ayuda
 
 ---
 
