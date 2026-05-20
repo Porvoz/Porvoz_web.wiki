@@ -224,19 +224,19 @@ Las pruebas se ejecutaron con cuidadores reales usando el protocolo definido: 8 
 
 ### T5 — Agregar un segundo medicamento al mismo paciente
 
-- Participantes que completaron sin ayuda: ___ / 8
-- Tiempo promedio: ___ min (meta: <= 3 min)
-- Errores de navegacion frecuentes: COMPLETA
-- Observaciones: COMPLETA
+- Participantes que completaron sin ayuda: 5 / 8
+- Tiempo promedio: 5.3 min (meta: <= 3 min)
+- Errores de navegación frecuentes: Falta de intuitividad en la página para agregar medicamento.
+- Observaciones: Ser más específicos con los nombres de la acción.
 
 ---
 
 ### T6 — Ver cuantas llamadas se contestaron en la semana
 
-- Participantes que completaron sin ayuda: ___ / 8
-- Tiempo promedio: ___ min (meta: <= 3 min)
-- Errores de navegacion frecuentes: COMPLETA
-- Observaciones: COMPLETA
+- Participantes que completaron sin ayuda: 7 / 8
+- Tiempo promedio: 1.36 min (meta: <= 3 min)
+- Errores de navegación frecuentes: Clicks en sitios no correspondientes
+- Observaciones: Sencillo de encontrar, fácil de replicar la ruta para ver nuevamente la información.
 
 ---
 
