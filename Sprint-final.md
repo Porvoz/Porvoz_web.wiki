@@ -177,11 +177,11 @@ Las pruebas se ejecutaron con cuidadores reales usando el protocolo definido: 8 
 
 
 **Perfil de participantes:**
-- Numero total: COMPLETAr
-- Edad promedio: COMPLETE 
-- Experiencia tecnica (basica/media/alta): COMPLETAR
+- Numero total: 8
+- Edad promedio: 32 
+- Experiencia tecnica (basica/media/alta): media
 
-**Se formularon correctamente las preguntas de seguimiento:** COMPLETA (Si/No)
+**Se formularon correctamente las preguntas de seguimiento:** Sí
 
 ---
 
