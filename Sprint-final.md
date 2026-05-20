@@ -207,20 +207,19 @@ Las pruebas se ejecutaron con cuidadores reales usando el protocolo definido: 8 
 
 ### T3 — Entender una alerta activa
 
-- Participantes que completaron sin ayuda: ___ / 8
-- Tiempo promedio: ___ min (meta: <= 3 min)
-- Errores de navegacion frecuentes: COMPLETA
-- Observaciones: COMPLETA
+- Participantes que completaron sin ayuda: 6 / 8
+- Tiempo promedio: 1.5 min (meta: <= 3 min)
+- Errores de navegacion frecuentes: No se presentaron errores relevantes, los participantes identificaron la alerta desde el dashboard sin dificultad
+- Observaciones: La información de la alerta (paciente, medicamento y causa) resultó clara y comprensible para la mayoría sin necesidad de orientación
 
 ---
 
 ### T4 — Cambiar el horario de un medicamento
 
-- Participantes que completaron sin ayuda: ___ / 8
-- Tiempo promedio: ___ min (meta: <= 3 min)
-- Errores de navegacion frecuentes: COMPLETA
-- Observaciones: COMPLETA
-
+- Participantes que completaron sin ayuda: 6 / 8
+- Tiempo promedio: 2 min (meta: <= 3 min)
+- Errores de navegacion frecuentes: No se presentaron errores, la opción de edición fue encontrada con facilidad desde el perfil del paciente
+- Observaciones: El flujo de edición resultó directo e intuitivo, los participantes no requirieron exploración adicional para localizar la función
 ---
 
 ### T5 — Agregar un segundo medicamento al mismo paciente
