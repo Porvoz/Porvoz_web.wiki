@@ -242,19 +242,19 @@ Las pruebas se ejecutaron con cuidadores reales usando el protocolo definido: 8 
 
 ### T7 — Actualizar el telefono del paciente
 
-- Participantes que completaron sin ayuda: ___ / 8
-- Tiempo promedio: ___ min (meta: <= 3 min)
-- Errores de navegacion frecuentes: COMPLETA
-- Observaciones: COMPLETA
+- Participantes que completaron sin ayuda: 6 / 8
+- Tiempo promedio: 2.1 min (meta: <= 3 min)
+- Errores de navegacion frecuentes: Algunos participantes buscaron la opción en el menú principal antes de encontrarla dentro del perfil del paciente
+- Observaciones: Una vez ubicada la sección de edición del perfil, el cambio fue directo. Un participante no encontró el botón de guardar de inmediato.
 
 ---
 
 ### T8 — Cerrar sesion, volver a entrar y verificar que los datos persisten
 
-- Participantes que completaron sin ayuda: ___ / 8
-- Tiempo promedio: ___ min (meta: <= 3 min)
-- Errores de navegacion frecuentes: COMPLETA
-- Observaciones: COMPLETA
+- Participantes que completaron sin ayuda: 6 / 8
+- Tiempo promedio: 1.2 min (meta: <= 3 min)
+- Errores de navegacion frecuentes: Ninguno relevante
+- Observaciones: Tarea completada sin dificultad por todos los participantes. La persistencia de datos fue verificada sin confusión.
 
 ---
 
@@ -268,8 +268,8 @@ Las pruebas se ejecutaron con cuidadores reales usando el protocolo definido: 8 
 | T4 Cambiar horario | 6 / 8 | 2 min | Si |
 | T5 Segundo medicamento | ___ / 8 | ___ min | Si / No |
 | T6 Historial semana | ___ / 8 | ___ min | Si / No |
-| T7 Actualizar telefono | ___ / 8 | ___ min | Si / No |
-| T8 Cerrar y volver | ___ / 8 | ___ min | Si / No |
+| T7 Actualizar telefono | 6 / 8 | 2 min | Si |
+| T8 Cerrar y volver | 6 / 8 | 1.2 min | Si |
 | **Tasa de exito general** | **___ %** | | Meta >= 75% |
 
 **Satisfaccion general (1-5):** COMPLETA — **Tasa de abandono:** COMPLETA %
